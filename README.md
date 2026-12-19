@@ -33,9 +33,6 @@ Authentication is required to access certain application features.
 
 Use the test account created during application testing.
 
-- **Username/Email:** [Enter your registered test email]
-- **Password:** [Enter your test account password]
-
 Users can also create a new account through the registration page.
 
 ## 5. Feature Checklist
