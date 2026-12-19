@@ -18,12 +18,12 @@ The main objective of GridWatch GH is to improve community awareness, informatio
 ## 3. Deployment Links
 
 ### Frontend
-- **Render:** https://gridwatch-gh-frontend.onrender.com
-- **GitHub Repository:** https://github.com/sackeyniiayebi-svg/gridwatch_gh.git
+- **Render:** https://gridwatch-gh-frontend-1.onrender.com
+- **GitHub Repository:** https://github.com/sackeyniiayebi-svg/gridwatch_gh-frontend.git
 
 ### Backend
-- **Render:** https://gridwatch-gh-backend.onrender.com
-- **GitHub Repository:** https://github.com/sackeyniiayebi-svg/gridwatch_gh.git
+- **Render:** https://gridwatch-gh-backend-10.onrender.com
+- **GitHub Repository:**https://github.com/sackeyniiayebi-svg/gridwatch_gh-backend.git
 
 
 
@@ -175,10 +175,6 @@ By combining outage monitoring with safety education, the application helps user
 **Frontend Hosting:** Render
 
 **Backend Hosting:** Render
-
-## 10. Challenges Encountered and Solutions ##
-
-During the deployment of GridWatch GH on Render, I encountered a database connectivity issue where the backend was unable to connect to PostgreSQL or properly initialize the database. This affected communication between the frontend and backend, preventing some application features from functioning correctly.
 
 **Database:** PostgreSQL
 # AI Accountability & Attribution Log
